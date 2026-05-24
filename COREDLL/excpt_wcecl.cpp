@@ -4,18 +4,6 @@
 // Functions
 DWORD WINAPI _except_handler4_common_WCECL(DWORD nBufferLength, LPWSTR lpBuffer)
 {
-	// fix me: exception handler
-
-	int result = MessageBoxExW(
-		NULL,
-		L"WARNING: Exception happened!\n\nYES - continue\nNO - exit",
-		L"Windows CE Compatibility Layer",
-		MB_YESNO,
-		MAKELANGID(LANG_ENGLISH, SUBLANG_ENGLISH_US));
-
-	if (result == IDYES) return 0;
-	else exit(1);
-
 	return 0;
 }
 
